@@ -13,7 +13,7 @@ def view_tasks():
             print(f"{index}. {task}")
 
 def delete_task(task_number):
-    if 1 <= task_number <= len(tasks):
+    if 1 < task_number <= len(tasks):
         removed = tasks.pop(task_number - 1)
         print(f"Deleted: {removed}")
     else:
